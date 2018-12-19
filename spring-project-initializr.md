@@ -17,4 +17,5 @@
 - spring.factories > org.springframework.boot.autoconfigure.EnableAutoConfiguration
 - @Configuration
 - @ConditionalOnXxxYyyZzz
-### **@EnableAutoConfiuration** 은 ~/.gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-autoconfigure/2.1.1.RELEASE/b8238b78cefe6d964f996599556af9ac8669a83d/spring-boot-autoconfigure-2.1.1.RELEASE.jar!/META-INF/spring.factories 에 있는 bean들을 자동으로 등록해준다.
+### @EnableAutoConfiuration 
+- Gradle: /org.springframework.boot/spring-boot-autoconfigure/2.1.1.RELEASE/spring-boot-autoconfigure-2.1.1.RELEASE.jar!/META-INF/spring.factories 에 있는 bean들을 자동으로 등록해준다.
